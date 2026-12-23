@@ -8,4 +8,4 @@ As a student ,I want to register on the system, so that i can participate in Act
 **Acceptance Criteria**
 - [ ] Given the student is on the registration page
 - [ ]  when valid details are entered
-- [ ]  then a new student account is created
+- [ ]  then a new student account is created.
